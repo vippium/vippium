@@ -1,0 +1,30 @@
+<svg width="1000" height="110" viewBox="0 0 1000 110" xmlns="http://w3.org">
+  <style>
+    .greeting {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 32px;
+      font-weight: 600;
+      fill: #1f2328;
+    }
+    .name {
+      fill: #475569;
+      font-weight: 700;
+    }
+    .subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 21px;
+      font-style: italic;
+      fill: #59636e;
+    }
+    .handle {
+      fill: #ea580c;
+      font-weight: 700;
+    }
+  </style>
+  <text x="50%" y="45" text-anchor="middle" class="greeting">
+    Hi 👋🏼, I'm <tspan class="name">Vipin Prajapat</tspan>
+  </text>
+  <text x="50%" y="85" text-anchor="middle" class="subtitle" transform="translate(0 -6)">
+    call me <tspan class="handle">vippium</tspan>
+  </text>
+</svg>
